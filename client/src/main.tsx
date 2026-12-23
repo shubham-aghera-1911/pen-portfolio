@@ -4,6 +4,7 @@ import {profile,projects,skillGroups,social} from './portfolio'
 import {ink,startEngine} from './engine'
 import Contact from './Contact'
 import Pen from './Pen'
+import NavLine from './NavLine'
 import './styles.css'
 const Stroke=({d,v='0 0 300 20',c=''}:{d:string;v?:string;c?:string})=><svg className={c} viewBox={v} aria-hidden><path data-ink d={d} pathLength={1}/></svg>
 const under='M4 12C70 4 190 18 296 8',ring='M62 8C20 0 2 40 10 66C22 100 82 102 93 62C102 28 80 6 46 12',tick='M12 55L38 80L90 18'
@@ -24,7 +25,7 @@ function App(){
     if(e.type==='pointerdown'){if(c.width!==Math.round(r.width)){c.width=r.width;c.height=r.height}c.setPointerCapture(e.pointerId);g.beginPath();g.moveTo(x,y)}else if(e.buttons){g.strokeStyle=ink.color;g.lineWidth=2.5;g.lineCap='round';g.lineTo(x,y);g.stroke()}}
   return <>
     <nav className={done?'on':''}><a href="#top" className="mark">{profile.name}</a><button className="menu" aria-expanded={menu} onClick={()=>setMenu(!menu)}>Menu</button>
-      <div className={menu?'links open':'links'}>{NAV.map(([id,l])=><a key={id} href={'#'+id} aria-current={active===id} onClick={()=>setMenu(false)}>{l}</a>)}</div><a className="talk" href="#contact">Let’s talk</a></nav>
+      <div className={menu?'links open':'links'}>{NAV.map(([id,l])=><a key={id} href={'#'+id} aria-current={active===id} onClick={()=>setMenu(false)}>{l}</a>)}<NavLine active={active} open={menu}/></div><a className="talk" href="#contact">Let’s talk</a></nav>
     <div className="pen" ref={pen} aria-hidden><Pen/></div>
     <main id="top">
       <header className="hero"><Note c="side left">{"📚 currently learning:\nDSA, databases, AI"}</Note><Note c="side right pink">{"🎓 B.Tech CSE\nSVNIT Surat, 2029"}</Note><h1 className="sr">Hi, I’m Shubham Aghera.</h1><canvas ref={canvas} className="word" aria-hidden/>

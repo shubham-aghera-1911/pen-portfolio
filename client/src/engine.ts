@@ -30,7 +30,7 @@ export function startEngine(canvas:HTMLCanvasElement,pen:HTMLElement,onState:(do
       const step=dt*rush/((cur.path?.45:.8)*SPEED);cur.p=want(cur)?Math.min(1,cur.p+step):Math.max(0,cur.p-step)}
     let tip:{x:number;y:number}|undefined,shown:Item|undefined
     for(const it of items){const p=it.p;if(p>0&&!it.el.dataset.c){it.el.dataset.c='1';it.el.style.setProperty(it.path?'stroke':'color',ink.color)}if(!p)delete it.el.dataset.c
-      if(it.path){it.el.style.strokeDashoffset=String(1-p);it.el.style.opacity=p?'1':'0'}else it.el.style.clipPath=`inset(-20% ${(1-p)*100}% -20% -5%)`
+      if(it.path){it.el.style.strokeDashoffset=String(1-p);it.el.style.opacity=p?'1':'0'}else it.el.style.clipPath=p>=1?'none':`inset(-20% ${(1-p)*100}% -20% -5%)`
       if(p>0)shown=it}
     const at=cur??shown
     if(hp>=1&&at){const p=at.p;if(at.path){const q=(at.el as SVGPathElement).getPointAtLength(at.len*p),k=at.w/at.vb;tip={x:at.x+q.x*k,y:at.y+q.y*k}}else tip={x:at.x+at.w*p,y:at.y+at.h*(.65+(p<1?.12*Math.sin(p*40):0))}}
