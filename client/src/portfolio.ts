@@ -76,7 +76,7 @@ export const projects: Project[] = [
     tagline: 'AI-powered heritage exploration',
     description: 'An AI-powered heritage exploration platform designed to make historical and cultural places more accessible through interactive technology.',
     technologies: ['React', 'TypeScript', 'Node.js', 'Prisma', 'PostgreSQL', 'Gemini API'],
-    thumbnail: '',
+    thumbnail: '/projects/heritagelens.jpg',
     githubUrl: 'https://github.com/shubham-aghera-1911/heritagelens',
     liveUrl: '',
     status: 'unspecified',
@@ -89,7 +89,7 @@ export const projects: Project[] = [
     tagline: 'Personal finance, understood',
     description: 'A personal finance management application designed to help users track expenses, monitor spending, and understand their financial habits.',
     technologies: ['MongoDB', 'Express.js', 'React', 'Node.js'],
-    thumbnail: '',
+    thumbnail: '/projects/expensetracker.jpg',
     githubUrl: 'https://github.com/shubham-aghera-1911/expense-tracker-pro',
     liveUrl: 'https://expense-tracker-pro-sa.netlify.app',
     status: 'unspecified',
@@ -109,20 +109,6 @@ export const projects: Project[] = [
     statusNote: 'Experimental — still being built.',
     featured: true,
     accent: '#FF4FD8',
-  },
-  {
-    id: 'freelanceos',
-    name: 'FreelanceOS',
-    tagline: 'A workspace for freelancers',
-    description: 'A productivity and project-management platform concept for freelancers.',
-    technologies: [], // TODO: add stack
-    thumbnail: '',
-    githubUrl: '',
-    liveUrl: '',
-    status: 'concept',
-    statusNote: 'Concept stage. Update this once implementation begins.',
-    featured: true,
-    accent: '#FFB86B',
   },
 ]
 

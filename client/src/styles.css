@@ -33,3 +33,4 @@ h2 span,footer span{padding-right:.18em}footer span{padding-left:.18em}
 .navline{position:absolute;height:6px;opacity:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none'%3E%3Cpath d='M2 4C30 1 65 6 98 2' fill='none' stroke='%23FF5A36' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100%}
 .eraser{position:absolute;width:20px;height:12px;opacity:0;pointer-events:none;rotate:-22deg;border-radius:3px;background:linear-gradient(90deg,#f3a0a8 60%,#2f4fa8 60%);box-shadow:1px 2px 3px #0004}
 @media(min-width:701px){.links{position:relative}}
+.shot.has{display:block;aspect-ratio:16/9;padding:0}.shot img{height:100%;object-fit:cover;object-position:top}a.shot{transition:translate .25s,box-shadow .25s}a.shot:hover{translate:0 -4px;box-shadow:4px 8px 16px #0003}
